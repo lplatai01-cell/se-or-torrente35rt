@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Cristóbal Colón</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        section {
+            padding: 20px;
+            margin: 20px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #2c3e50;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #2c3e50;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Cristóbal Colón</h1>
+    <p>El navegante que cambió la historia</p>
+</header>
+
+<section>
+    <h2>¿Quién fue?</h2>
+    <p>Cristóbal Colón fue un navegante y explorador nacido en Génova en 1451. Es conocido por haber llegado a América en 1492, financiado por los Reyes Católicos de España.</p>
+</section>
+
+<section>
+    <h2>Viajes importantes</h2>
+    <ul>
+        <li>Primer viaje (1492): Llegada a América</li>
+        <li>Segundo viaje (1493)</li>
+        <li>Tercer viaje (1498)</li>
+        <li>Cuarto viaje (1502)</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Impacto histórico</h2>
+    <p>El viaje de Colón marcó el inicio del contacto entre Europa y América, cambiando la historia del mundo para siempre. Este hecho es conocido como el "Descubrimiento de América".</p>
+</section>
+
+<section>
+    <h2>Curiosidades</h2>
+    <ul>
+        <li>Creía que había llegado a Asia.</li>
+        <li>Murió sin saber que había descubierto un nuevo continente.</li>
+        <li>Sus viajes fueron financiados por Isabel y Fernando.</li>
+    </ul>
+</section>
+
+<footer>
+    <p>Página educativa sobre Cristóbal Colón</p>
+</footer>
+
+</body>
+</html>
